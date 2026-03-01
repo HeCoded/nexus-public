@@ -28,8 +28,8 @@
   <packaging>pom</packaging>
 
   <properties>
-    <bouncycastle.version>1.78.1</bouncycastle.version>
-    <apache-shiro.version>1.13.0</apache-shiro.version>
+    <bouncycastle.version>1.79</bouncycastle.version>
+    <apache-shiro.version>2.1.0</apache-shiro.version>
     <java-jwt.version>3.16.0</java-jwt.version>
   </properties>
 
